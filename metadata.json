@@ -1,0 +1,6 @@
+{
+  "name": "Nexi's Playground",
+  "description": "Multi-room 2.5D arena survivor roguelite with 8 biomes, 5 heroes, 8 weapons, 31 monsters, jump pads, teleporters, shrines, bosses, meta upgrades, and trophies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

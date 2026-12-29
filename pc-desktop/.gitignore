@@ -1,0 +1,7 @@
+build/
+.gradle/
+.kotlin/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.tmp
+.DS_Store

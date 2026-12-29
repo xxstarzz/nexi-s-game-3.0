@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Nexi\'s Playground</string>
+    <string name="tagline">26 HEROES • 28 WEAPONS • 24 RELICS</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_retry">PLAY AGAIN</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_home">MENU</string>
+    <string name="action_next_wave">NEXT FLOOR</string>
+    <string name="action_endless">ENDLESS</string>
+    <string name="action_slam">SLAM</string>
+    <string name="action_dash">DASH</string>
+    <string name="action_bonk_dash">SLAM</string>
+    <string name="action_reroll">REROLL</string>
+    <string name="action_merge">MERGE</string>
+    <string name="action_recycle">SELL</string>
+    <string name="action_buy">BUY</string>
+    <string name="label_pause">Pause</string>
+    <string name="label_sound">Sound</string>
+    <string name="label_music">Music</string>
+    <string name="label_best_wave">Best Floor</string>
+    <string name="label_best_kills">Best KOs</string>
+    <string name="label_choose_hero">Heroes</string>
+    <string name="label_level_up">LEVEL UP!</string>
+    <string name="label_shrine">SHRINE BLESSING!</string>
+    <string name="label_wave_shop">TOWER SHOP</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_game_over">BONKED!</string>
+    <string name="label_victory">PLAYGROUND CHAMPION!</string>
+    <string name="label_weapons">WEAPONS</string>
+    <string name="label_stats">STATS</string>
+</resources>
